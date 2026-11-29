@@ -5,7 +5,7 @@
     <link>http://example.com/</link>
     <language>en</language>
     <copyright>All rights reserved 2026, ktkr3d</copyright>
-    <lastBuildDate>Tue, 24 Nov 2026 08:41:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:28:58 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <image>
       <url>http://example.com/icon.png</url>
@@ -13,6 +13,20 @@
       <link>http://example.com/</link>
     </image>
     <atom:link href="http://example.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Stability Matrix - ComfyUI (3)</title>
+      <link>http://example.com/2026/11/25/Stability-Matrix-ComfyUI-3/</link>
+      <description>
+        <![CDATA[<div style="text-align: center;">
+<video controls src="/images/ComfyUI_00004_.mp4" title="Title" style="width: 100%; max-width: 768px;"></video>
+</div>
+
+<p>ComfyUIで静止画から動画を生成してみました。</p>]]>
+      </description>
+      <author>ktkr3d</author>
+      <category domain="http://example.com/tags/comfyui/">comfyui</category>
+      <pubDate>Tue, 24 Nov 2026 17:12:57 GMT</pubDate>
+    </item>
     <item>
       <title>Stability Matrix - ComfyUI (2)</title>
       <link>http://example.com/2026/11/23/Stability-Matrix-ComfyUI-2/</link>
@@ -284,18 +298,6 @@
       <author>ktkr3d</author>
       <category domain="http://example.com/tags/wow/">wow</category>
       <pubDate>Tue, 11 Aug 2026 08:53:47 GMT</pubDate>
-    </item>
-    <item>
-      <title>oUF MyLayout Addon v0.3.0</title>
-      <link>http://example.com/2026/08/09/oUF-MyLayout-Addon-v0-3-0/</link>
-      <description>
-        <![CDATA[<p><img src="/images/ouf_mylayout_v0.3.0.jpg"></p>
-<p><a]]>
-      </description>
-      <author>ktkr3d</author>
-      <category domain="http://example.com/tags/wow/">wow</category>
-      <category domain="http://example.com/tags/oUF/">oUF</category>
-      <pubDate>Sat, 08 Aug 2026 23:40:19 GMT</pubDate>
     </item>
   </channel>
 </rss>
