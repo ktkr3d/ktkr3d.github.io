@@ -5,7 +5,7 @@
     <link>http://example.com/</link>
     <language>en</language>
     <copyright>All rights reserved 2026, ktkr3d</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 22:07:31 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:49:20 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <image>
       <url>http://example.com/icon.png</url>
@@ -13,6 +13,32 @@
       <link>http://example.com/</link>
     </image>
     <atom:link href="http://example.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Stability Matrix - ComfyUI (4)</title>
+      <link>http://example.com/2026/12/05/Stability-Matrix-ComfyUI-4/</link>
+      <description>
+        <![CDATA[<p><img src="https://mintcdn.com/dripart/QzWbjSCBG7w61rR3/logo/light.svg"></p>
+<p>IrodoriTTSでTTSしてみました。<br><a href="https://github.com/kjranyone/comfy-IrodoriTTS">https://github.com/kjranyone/comfy-IrodoriTTS</a><br><a href="https://github.com/Aratako/Irodori-TTS">https://github.com/Aratako/Irodori-TTS</a></p>
+<p>また、サンプルボイス採取用にCachyOSにVOICEVOXエンジンの環境とNUXT3アプリを設定しました。<br><a href="https://ktkr3d.github.io/2023/12/31/Nuxt3-VOICEVOX/?highlight=%E3%81%9A%E3%82%93%E3%81%A0%E3%82%82%E3%82%93">https://ktkr3d.github.io/2023/12/31/Nuxt3-VOICEVOX/?highlight=%E3%81%9A%E3%82%93%E3%81%A0%E3%82%82%E3%82%93</a></p>]]>
+      </description>
+      <author>ktkr3d</author>
+      <category domain="http://example.com/tags/voicevox/">voicevox</category>
+      <category domain="http://example.com/tags/comfyui/">comfyui</category>
+      <category domain="http://example.com/tags/irodoritts/">irodoritts</category>
+      <pubDate>Sat, 05 Dec 2026 12:23:26 GMT</pubDate>
+    </item>
+    <item>
+      <title>Noctalia Plugin: User Task Manager</title>
+      <link>http://example.com/2026/12/03/Noctalia-Plugin-User-Task-Manager/</link>
+      <description>
+        <![CDATA[<p><img src="/images/noctalia-plugin-user-task-manager.webp"></p>
+<p>Systemd User Task ManagerをNoctaliaプラグインにしてみました。</p>]]>
+      </description>
+      <author>ktkr3d</author>
+      <category domain="http://example.com/tags/systemd/">systemd</category>
+      <category domain="http://example.com/tags/noctalia/">noctalia</category>
+      <pubDate>Thu, 03 Dec 2026 09:59:38 GMT</pubDate>
+    </item>
     <item>
       <title>Stability Matrix - ComfyUI (3)</title>
       <link>http://example.com/2026/11/25/Stability-Matrix-ComfyUI-3/</link>
@@ -273,31 +299,6 @@
       <category domain="http://example.com/tags/wow/">wow</category>
       <category domain="http://example.com/tags/addon/">addon</category>
       <pubDate>Sat, 15 Aug 2026 09:00:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>SSF</title>
-      <link>http://example.com/2026/08/12/SSF/</link>
-      <description>
-        <![CDATA[<p><img src="/images/vf2_keyassign.png"><br>SSFでセガサターンのゲームを遊んでみました。</p>]]>
-      </description>
-      <author>ktkr3d</author>
-      <category domain="http://example.com/tags/ssf/">ssf</category>
-      <category domain="http://example.com/tags/vf2/">vf2</category>
-      <pubDate>Tue, 11 Aug 2026 18:55:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>WoW Keybinding</title>
-      <link>http://example.com/2026/08/11/WoW-Keybinding/</link>
-      <description>
-        <![CDATA[<p><img src="/images/wow_keybinding.png"><br>Bellularのキーバインドガイドが新しくなっていたので適用してみました。各クラス&#x2F;スペックのおすすめキーバインドを取り込むことができます。<br>また、各クラス&#x2F;スペック間で統一されたキーバインドを実現できます。例えば、防御強化系は<kbd>Z</kbd>、移動加速系は<kbd>X</kbd>、妨害系は<kbd>C</kbd>、インタラプト系は<kbd>V</kbd>、ヒール系は<kbd>Ctrl</kbd>+<kbd>1</kbd>、等。</p>
-<ul>
-<li>アドオン<br>  <a href="https://www.curseforge.com/wow/addons/keybinding">https://www.curseforge.com/wow/addons/keybinding</a></li>
-<li>Webツール<br>  <a href="https://keybinding.bellular.games/">https://keybinding.bellular.games/</a></li>
-</ul>]]>
-      </description>
-      <author>ktkr3d</author>
-      <category domain="http://example.com/tags/wow/">wow</category>
-      <pubDate>Tue, 11 Aug 2026 08:53:47 GMT</pubDate>
     </item>
   </channel>
 </rss>
