@@ -5,7 +5,7 @@
     <link>http://example.com/</link>
     <language>en</language>
     <copyright>All rights reserved 2026, ktkr3d</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 14:49:20 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:40:02 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <image>
       <url>http://example.com/icon.png</url>
@@ -19,7 +19,7 @@
       <description>
         <![CDATA[<p><img src="https://mintcdn.com/dripart/QzWbjSCBG7w61rR3/logo/light.svg"></p>
 <p>IrodoriTTSでTTSしてみました。<br><a href="https://github.com/kjranyone/comfy-IrodoriTTS">https://github.com/kjranyone/comfy-IrodoriTTS</a><br><a href="https://github.com/Aratako/Irodori-TTS">https://github.com/Aratako/Irodori-TTS</a></p>
-<p>また、サンプルボイス採取用にCachyOSにVOICEVOXエンジンの環境とNUXT3アプリを設定しました。<br><a href="https://ktkr3d.github.io/2023/12/31/Nuxt3-VOICEVOX/?highlight=%E3%81%9A%E3%82%93%E3%81%A0%E3%82%82%E3%82%93">https://ktkr3d.github.io/2023/12/31/Nuxt3-VOICEVOX/?highlight=%E3%81%9A%E3%82%93%E3%81%A0%E3%82%82%E3%82%93</a></p>]]>
+<p>また、サンプルボイス採取用にCachyOSにVOICEVOXエンジンの環境とNUXT3アプリを設定しました。<br><a href="https://ktkr3d.github.io/2023/12/31/Nuxt3-VOICEVOX">https://ktkr3d.github.io/2023/12/31/Nuxt3-VOICEVOX</a></p>]]>
       </description>
       <author>ktkr3d</author>
       <category domain="http://example.com/tags/voicevox/">voicevox</category>
