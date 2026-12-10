@@ -5,7 +5,7 @@
     <link>http://example.com/</link>
     <language>en</language>
     <copyright>All rights reserved 2026, ktkr3d</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 23:40:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:48:43 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <image>
       <url>http://example.com/icon.png</url>
@@ -13,6 +13,24 @@
       <link>http://example.com/</link>
     </image>
     <atom:link href="http://example.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Umbriel</title>
+      <link>http://example.com/2026/12/10/Umbriel/</link>
+      <description>
+        <![CDATA[<img src="https://camo.githubusercontent.com/66f423bbe13dd78fa99d437f21ef82412201c8420e2f0a4868d7423a94e696ec/68747470733a2f2f6173736574732e6e6f6374616c69612e6465762f3f66696c653d756d627269656c2e737667" style="width: 192px;">
+
+<p>Umbriel は、wlroots と umbrielfx（SceneFX のフォーク）をベースにした Wayland コンポジタです。HyprlandからUmbrielに移行してみました。これはおもしろいですね。</p>
+<p>Scrollingレイアウトでは、画面半分(0.5)毎に新しいウィンドウが右側に生成していきます。画面全体(1.0)を要求するアプリについては幅を変動(<kbd>Mod</kbd>+<kbd>R</kbd> : <code>window-cycle-primary-extent</code> )させることも可能でした。<br>画面左上隅にマウスを移動するとすべてのウィンドウが表示(<code>overview-open</code>)されます。今どこにいるかの確認や移動が容易です。</p>
+<p>新しいワークスペースは下側に生成されるイメージです。(<kbd>Mod</kbd>+数字 で移動)</p>
+<p>Hyprlandと比べて日本語入力切り替えが安定しています。</p>
+<p><a href="https://github.com/noctalia-dev/umbriel">https://github.com/noctalia-dev/umbriel</a></p>]]>
+      </description>
+      <author>ktkr3d</author>
+      <category domain="http://example.com/tags/cachyos/">cachyos</category>
+      <category domain="http://example.com/tags/noctalia/">noctalia</category>
+      <category domain="http://example.com/tags/umbriel/">umbriel</category>
+      <pubDate>Wed, 09 Dec 2026 21:03:42 GMT</pubDate>
+    </item>
     <item>
       <title>Stability Matrix - ComfyUI (4)</title>
       <link>http://example.com/2026/12/05/Stability-Matrix-ComfyUI-4/</link>
@@ -287,18 +305,6 @@
       <category domain="http://example.com/tags/qt6/">qt6</category>
       <category domain="http://example.com/tags/quickshell/">quickshell</category>
       <pubDate>Wed, 26 Aug 2026 23:36:50 GMT</pubDate>
-    </item>
-    <item>
-      <title>WoW OnUseGear Addon</title>
-      <link>http://example.com/2026/08/15/WoW-OnUseGear-Addon/</link>
-      <description>
-        <![CDATA[<p><img src="/images/onusegear.png"><br><a href="https://github.com/ktkr3d/OnUseGear">https://github.com/ktkr3d/OnUseGear</a></p>
-<p>装備しているアイテムの中で使用(<code>Use</code>)できるものをアクションボタン化するアドオンを作成しました。<br>対象はトリンケットだけではなく、武器や防具で使用できるものを含めて自動的に列挙します。</p>]]>
-      </description>
-      <author>ktkr3d</author>
-      <category domain="http://example.com/tags/wow/">wow</category>
-      <category domain="http://example.com/tags/addon/">addon</category>
-      <pubDate>Sat, 15 Aug 2026 09:00:28 GMT</pubDate>
     </item>
   </channel>
 </rss>
