@@ -5,7 +5,7 @@
     <link>http://example.com/</link>
     <language>en</language>
     <copyright>All rights reserved 2026, ktkr3d</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 12:29:13 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 16:19:53 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <image>
       <url>http://example.com/icon.png</url>
@@ -19,11 +19,23 @@
       <description>
         <![CDATA[<img src="https://camo.githubusercontent.com/66f423bbe13dd78fa99d437f21ef82412201c8420e2f0a4868d7423a94e696ec/68747470733a2f2f6173736574732e6e6f6374616c69612e6465762f3f66696c653d756d627269656c2e737667" style="width: 192px;">
 
-<p>Umbriel は、wlroots と umbrielfx（SceneFX のフォーク）をベースにした Wayland コンポジタです。HyprlandからUmbrielに移行してみました。これはおもしろいですね。</p>
-<p>Scrollingレイアウトでは、画面半分(0.5)毎に新しいウィンドウが右側に生成していきます。画面全体(1.0)を要求するアプリについては幅を変動(<kbd>Mod</kbd>+<kbd>R</kbd> : <code>window-cycle-primary-extent</code> )させることも可能でした。<br>画面左上隅にマウスを移動するとすべてのウィンドウが表示(<code>overview-open</code>)されます。今どこにいるかの確認や移動が容易です。</p>
-<p>新しいワークスペースは下側に生成されるイメージです。(<kbd>Mod</kbd>+数字 で移動)</p>
-<p>Hyprlandと比べて日本語入力切り替えが安定しています。</p>
-<p><a href="https://github.com/noctalia-dev/umbriel">https://github.com/noctalia-dev/umbriel</a></p>]]>
+<p>UmbrielはNoctalia開発チームによって作られたwlrootsベースのWaylandコンポジタ（タイル型ウィンドウマネージャ）です。スクロール型をデフォルトとしつつ、従来の分割方式やフローティング方式をワークスペースごとに柔軟に切り替えられる点が最大の特徴です。</p>
+<p>Hyprlandから移行してみました。Noctaliaとの親和性が高いです。日本語入力が安定しています。</p>
+<p><a href="https://github.com/noctalia-dev/umbriel">https://github.com/noctalia-dev/umbriel</a></p>
+<h4 id="4つのタイリング（レイアウト）方式"><a href="#4つのタイリング（レイアウト）方式" class="headerlink" title="4つのタイリング（レイアウト）方式"></a>4つのタイリング（レイアウト）方式</h4><p>Umbrielはワークスペース単位で独立してレイアウトを切り替えられる設計になっており、用途に応じて以下の4方式を使い分けられます。</p>
+<ul>
+<li>Scrolling（デフォルト）<br>  横長の無限キャンバス（ストリップ）上に列単位でウィンドウを並べ、画面をスクロールして表示する。1つの列に複数ウィンドウを縦積みも可能。</li>
+<li>Dwindle<br>  新しいウィンドウを開くたびに、フォーカス中のタイルを2分割して画面全体を埋める（Hyprlandやbspwmでお馴染みの方式）。</li>
+<li>Master<br>  メイン領域（Master）に置いたウィンドウの横（または左右）に、残りのウィンドウをスタック領域として並べる（dwmやAwesomeWMに近い方式）。</li>
+<li>Stacking<br>  従来のデスクトップ環境のように、ウィンドウを自由なサイズ・位置で重ねて配置するフローティング方式（タイトルバーや端スナップ対応）。</li>
+</ul>
+<h4 id="環境設定方法"><a href="#環境設定方法" class="headerlink" title="環境設定方法"></a>環境設定方法</h4><p>設定ファイルは~&#x2F;.config&#x2F;umbriel&#x2F;config.toml です。</p>
+<ul>
+<li><p>ファイルを編集して設定<br>  サンプルが公開されています。<br>  <a href="https://github.com/noctalia-dev/umbriel/blob/main/examples/config.toml">https://github.com/noctalia-dev/umbriel/blob/main/examples/config.toml</a></p>
+</li>
+<li><p>GUIツールで設定<br>  NoctaliaプラグインのUmbriel Settingsがあります。<br>  <a href="https://noctalia.dev/plugins/community/umbriel-settings">https://noctalia.dev/plugins/community/umbriel-settings</a></p>
+</li>
+</ul>]]>
       </description>
       <author>ktkr3d</author>
       <category domain="http://example.com/tags/cachyos/">cachyos</category>
