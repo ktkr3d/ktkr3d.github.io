@@ -5,7 +5,7 @@
     <link>http://example.com/</link>
     <language>en</language>
     <copyright>All rights reserved 2026, ktkr3d</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 08:22:13 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:07:36 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <image>
       <url>http://example.com/icon.png</url>
@@ -29,9 +29,8 @@
 <li>Master<br>  メイン領域（Master）に置いたウィンドウの横（または左右）に、残りのウィンドウをスタック領域として並べる（dwmやAwesomeWMに近い方式）。</li>
 <li>Stacking<br>  従来のデスクトップ環境のように、ウィンドウを自由なサイズ・位置で重ねて配置するフローティング方式（タイトルバーや端スナップ対応）。</li>
 </ul>
-<h4 id="環境設定方法"><a href="#環境設定方法" class="headerlink" title="環境設定方法"></a>環境設定方法</h4><p>設定ファイルは~&#x2F;.config&#x2F;umbriel&#x2F;config.toml です。</p>
-<ul>
-<li><p>ファイルを編集して設定<br>  サンプルが公開されています。<br>  <a href="https://github.com/noctalia-dev/umbriel/blob/main/examples/config.toml">https://github.com/noctalia-dev/umbriel/blob/main/examples/config.toml</a></p>
+<h4 id="環境設定方法"><a href="#環境設定方法" class="headerlink" title="環境設定方法"></a>環境設定方法</h4><ul>
+<li><p>ファイルを編集して設定<br>  設定ファイルは~&#x2F;.config&#x2F;umbriel&#x2F;config.toml です。サンプルが公開されています。<br>  <a href="https://github.com/noctalia-dev/umbriel/blob/main/examples/config.toml">https://github.com/noctalia-dev/umbriel/blob/main/examples/config.toml</a></p>
 </li>
 <li><p>GUIツールで設定<br>  NoctaliaプラグインのUmbriel Settingsがあります。<br>  <a href="https://noctalia.dev/plugins/community/umbriel-settings">https://noctalia.dev/plugins/community/umbriel-settings</a></p>
 </li>
