@@ -5,7 +5,7 @@
     <link>http://example.com/</link>
     <language>en</language>
     <copyright>All rights reserved 2026, ktkr3d</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 07:33:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:53:10 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <image>
       <url>http://example.com/icon.png</url>
@@ -13,6 +13,19 @@
       <link>http://example.com/</link>
     </image>
     <atom:link href="http://example.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Headless Umbriel</title>
+      <link>http://example.com/2026/12/17/Headless-Umbriel/</link>
+      <description>
+        <![CDATA[<p><img src="https://img.icons8.com/?size=128&id=GTUAnLIBADuV&format=png"></p>
+<p>ヘッドレスのUmbriel環境を構築してみました。</p>]]>
+      </description>
+      <author>ktkr3d</author>
+      <category domain="http://example.com/tags/rdp/">rdp</category>
+      <category domain="http://example.com/tags/noctalia/">noctalia</category>
+      <category domain="http://example.com/tags/umbriel/">umbriel</category>
+      <pubDate>Thu, 17 Dec 2026 07:48:44 GMT</pubDate>
+    </item>
     <item>
       <title>Umbriel</title>
       <link>http://example.com/2026/12/10/Umbriel/</link>
@@ -305,17 +318,6 @@
       <category domain="http://example.com/tags/marp/">marp</category>
       <category domain="http://example.com/tags/google-charts/">google-charts</category>
       <pubDate>Mon, 31 Aug 2026 09:49:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>Quickshell automatic rebuild</title>
-      <link>http://example.com/2026/08/27/quickshell-automatic-rebuild/</link>
-      <description>
-        <![CDATA[<p>Qt6を最新化したらquickshellが起動しなくなりました。quickshellとQt6の整合性が崩れたことが原因なのでQt6の更新と連動してquickshellをリビルドするようにしてみました。</p>]]>
-      </description>
-      <author>ktkr3d</author>
-      <category domain="http://example.com/tags/qt6/">qt6</category>
-      <category domain="http://example.com/tags/quickshell/">quickshell</category>
-      <pubDate>Wed, 26 Aug 2026 23:36:50 GMT</pubDate>
     </item>
   </channel>
 </rss>
