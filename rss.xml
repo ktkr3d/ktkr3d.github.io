@@ -5,7 +5,7 @@
     <link>http://example.com/</link>
     <language>en</language>
     <copyright>All rights reserved 2026, ktkr3d</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 08:53:10 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:53:05 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <image>
       <url>http://example.com/icon.png</url>
@@ -13,6 +13,19 @@
       <link>http://example.com/</link>
     </image>
     <atom:link href="http://example.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>LFG Queue Tracker</title>
+      <link>http://example.com/2026/12/18/LFG-Queue-Tracker/</link>
+      <description>
+        <![CDATA[<p><img src="/images/lfg-queue-trtacker.png"></p>
+<p>WoWのアドオンLFG Queue Trackerを作りました。<br>各キューのロール毎の人数&#x2F;不足数の状況をリアルタイムに表示します。</p>
+<p><a href="https://github.com/ktkr3d/LFGQueueTracker">https://github.com/ktkr3d/LFGQueueTracker</a></p>]]>
+      </description>
+      <author>ktkr3d</author>
+      <category domain="http://example.com/tags/wow/">wow</category>
+      <category domain="http://example.com/tags/addon/">addon</category>
+      <pubDate>Thu, 17 Dec 2026 18:43:52 GMT</pubDate>
+    </item>
     <item>
       <title>Headless Umbriel</title>
       <link>http://example.com/2026/12/17/Headless-Umbriel/</link>
@@ -305,19 +318,6 @@
       <category domain="http://example.com/tags/slidev/">slidev</category>
       <category domain="http://example.com/tags/googlecharts/">googlecharts</category>
       <pubDate>Thu, 03 Sep 2026 19:56:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>GeoChart SVG image</title>
-      <link>http://example.com/2026/08/31/GeoChart-SVG-image/</link>
-      <description>
-        <![CDATA[<p><img src="/images/geochart-world.svg"></p>
-<p>Google ChartsのGeoChartで作成した地図をSVGファイル化してみます。</p>
-<p><a href="https://developers.google.com/chart/interactive/docs/gallery/geochart">https://developers.google.com/chart/interactive/docs/gallery/geochart</a></p>]]>
-      </description>
-      <author>ktkr3d</author>
-      <category domain="http://example.com/tags/marp/">marp</category>
-      <category domain="http://example.com/tags/google-charts/">google-charts</category>
-      <pubDate>Mon, 31 Aug 2026 09:49:43 GMT</pubDate>
     </item>
   </channel>
 </rss>
