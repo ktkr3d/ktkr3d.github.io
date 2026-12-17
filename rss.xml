@@ -5,7 +5,7 @@
     <link>http://example.com/</link>
     <language>en</language>
     <copyright>All rights reserved 2026, ktkr3d</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 21:19:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:54:48 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <image>
       <url>http://example.com/icon.png</url>
@@ -18,7 +18,7 @@
       <link>http://example.com/2026/12/18/LFG-Queue-Tracker/</link>
       <description>
         <![CDATA[<p><img src="/images/lfg-queue-trtacker.png"></p>
-<p>WoWのアドオンLFG Queue Trackerを作りました。<br>LFG(Looking for group)でダンジョンやレイドにエントリーした際に、インスタンス毎のキューに対して各ロール(T: Tank, H: Healer, D: DPS)の待機人数&#x2F;不足人数をリアルタイムに表示します。</p>
+<p>WoWのアドオンLFG Queue Trackerを作りました。<br>LFG(Looking for group)でダンジョンやレイドにエントリーした際に、各ロール(T: Tank, H: Healer, D: DPS)の待機人数&#x2F;不足人数をリアルタイムに一覧表示します。</p>
 <p><a href="https://github.com/ktkr3d/LFGQueueTracker">https://github.com/ktkr3d/LFGQueueTracker</a></p>]]>
       </description>
       <author>ktkr3d</author>
